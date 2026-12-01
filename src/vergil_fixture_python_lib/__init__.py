@@ -17,6 +17,7 @@ from vergil_fixture_python_lib.local_version import local_version
 from vergil_fixture_python_lib.major_version import major_version
 from vergil_fixture_python_lib.micro_version import micro_version
 from vergil_fixture_python_lib.minor_version import minor_version
+from vergil_fixture_python_lib.public_version import public_version
 from vergil_fixture_python_lib.render_table import render_table
 
 __all__ = [
@@ -32,5 +33,6 @@ __all__ = [
     "major_version",
     "micro_version",
     "minor_version",
+    "public_version",
     "render_table",
 ]

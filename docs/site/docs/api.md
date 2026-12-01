@@ -15,6 +15,7 @@ from vergil_fixture_python_lib import (
     major_version,
     micro_version,
     minor_version,
+    public_version,
     render_table,
 )
 ```
@@ -185,6 +186,22 @@ the release numbers. A version with one release number has a minor number of
 10
 >>> minor_version("3")
 0
+```
+
+Raises `packaging.version.InvalidVersion` when the string is not a PEP 440
+version.
+
+## `public_version(version)`
+
+Returns the public part of a PEP 440 version string: the version with its
+local segment (the `+...` suffix) removed. The epoch, release, pre-release,
+post-release and development segments are kept, and a leading `v` is dropped.
+
+```python
+>>> public_version("1.2.0+local.1")
+'1.2.0'
+>>> public_version("1!2.0a1+x")
+'1!2.0a1'
 ```
 
 Raises `packaging.version.InvalidVersion` when the string is not a PEP 440
