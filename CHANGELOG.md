@@ -5,6 +5,27 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.10] - 2026-12-02
+
+### Chores
+
+- uv lock --upgrade
+- sync the managed files with the released templates (#127)
+
+### Documentation
+
+- add NOTES.md for the live run (#125)
+
+### Features
+
+- add step_1 to the chain module (#118)
+- add step_2 to the chain module (#119)
+- add step_3 to the chain module (#120)
+- add step_4 to the chain module (#121)
+- add step_5 to the chain module (#122)
+- add step_6 to the chain module (#123)
+- add public_version and roll rich back in uv.lock (#128)
+
 ## [0.1.9] - 2026-11-28
 
 ### CI
