@@ -17,6 +17,7 @@ from vergil_fixture_python_lib import (
     micro_version,
     minor_version,
     public_version,
+    release_version,
     render_table,
 )
 ```
@@ -218,6 +219,22 @@ a `str`, or `None` when the version has no local segment.
 'ubuntu.1'
 >>> local_version("v2.0") is None
 True
+```
+
+Raises `packaging.version.InvalidVersion` when the string is not a PEP 440
+version.
+
+## `release_version(version)`
+
+Returns the release numbers of a PEP 440 version string, as a `tuple` of
+`int`s: the dot-separated numbers after any epoch and leading `v`, with
+whatever follows them dropped.
+
+```python
+>>> release_version("1.2.3rc1")
+(1, 2, 3)
+>>> release_version("1!2.0")
+(2, 0)
 ```
 
 Raises `packaging.version.InvalidVersion` when the string is not a PEP 440
