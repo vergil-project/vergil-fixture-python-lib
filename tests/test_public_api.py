@@ -18,6 +18,7 @@ def test_public_api_names() -> None:
         "micro_version",
         "minor_version",
         "public_version",
+        "release_version",
         "render_table",
     ]
 

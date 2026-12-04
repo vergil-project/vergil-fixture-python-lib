@@ -12,10 +12,12 @@ from vergil_fixture_python_lib import (
     is_postrelease,
     is_prerelease,
     latest_version,
+    local_version,
     major_version,
     micro_version,
     minor_version,
     public_version,
+    release_version,
     render_table,
 )
 ```
@@ -202,6 +204,37 @@ post-release and development segments are kept, and a leading `v` is dropped.
 '1.2.0'
 >>> public_version("1!2.0a1+x")
 '1!2.0a1'
+```
+
+Raises `packaging.version.InvalidVersion` when the string is not a PEP 440
+version.
+
+## `local_version(version)`
+
+Returns the local segment of a PEP 440 version string: the part after `+`, as
+a `str`, or `None` when the version has no local segment.
+
+```python
+>>> local_version("1.0+ubuntu.1")
+'ubuntu.1'
+>>> local_version("v2.0") is None
+True
+```
+
+Raises `packaging.version.InvalidVersion` when the string is not a PEP 440
+version.
+
+## `release_version(version)`
+
+Returns the release numbers of a PEP 440 version string, as a `tuple` of
+`int`s: the dot-separated numbers after any epoch and leading `v`, with
+whatever follows them dropped.
+
+```python
+>>> release_version("1.2.3rc1")
+(1, 2, 3)
+>>> release_version("1!2.0")
+(2, 0)
 ```
 
 Raises `packaging.version.InvalidVersion` when the string is not a PEP 440
