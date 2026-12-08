@@ -9,6 +9,7 @@ from vergil_fixture_python_lib import (
     epoch_version,
     greet,
     is_devrelease,
+    is_final_release,
     is_postrelease,
     is_prerelease,
     latest_version,
@@ -74,6 +75,21 @@ post-release are not.
 >>> is_prerelease("2.0.0rc1")
 True
 >>> is_prerelease("1.0.post1")
+False
+```
+
+Raises `packaging.version.InvalidVersion` when the string is not a PEP 440
+version.
+
+## `is_final_release(version)`
+
+Returns whether a PEP 440 version string is a final release: neither a
+pre-release, a development release nor a post-release.
+
+```python
+>>> is_final_release("2.0.0")
+True
+>>> is_final_release("1.0.post1")
 False
 ```
 
