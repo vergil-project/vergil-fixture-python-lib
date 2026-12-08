@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.12] - 2026-12-08
+
+### Chores
+
+- uv lock --upgrade
+
+### Features
+
+- add is_final_release and roll back packaging in uv.lock (#145)
+
 ## [0.1.11] - 2026-12-04
 
 ### Chores

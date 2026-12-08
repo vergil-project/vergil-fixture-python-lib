@@ -10,6 +10,7 @@ def test_public_api_names() -> None:
         "epoch_version",
         "greet",
         "is_devrelease",
+        "is_final_release",
         "is_postrelease",
         "is_prerelease",
         "latest_version",
