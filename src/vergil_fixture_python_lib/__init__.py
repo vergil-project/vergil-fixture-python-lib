@@ -10,6 +10,7 @@ from vergil_fixture_python_lib.compare_versions import compare_versions
 from vergil_fixture_python_lib.epoch_version import epoch_version
 from vergil_fixture_python_lib.greet import greet
 from vergil_fixture_python_lib.is_devrelease import is_devrelease
+from vergil_fixture_python_lib.is_final_release import is_final_release
 from vergil_fixture_python_lib.is_postrelease import is_postrelease
 from vergil_fixture_python_lib.is_prerelease import is_prerelease
 from vergil_fixture_python_lib.latest_version import latest_version
@@ -27,6 +28,7 @@ __all__ = [
     "epoch_version",
     "greet",
     "is_devrelease",
+    "is_final_release",
     "is_postrelease",
     "is_prerelease",
     "latest_version",
