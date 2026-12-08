@@ -484,6 +484,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#is_final_releaseversion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        is_final_release(version)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#is_postreleaseversion" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -683,6 +694,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#is_final_releaseversion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        is_final_release(version)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#is_postreleaseversion" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -828,6 +850,7 @@
     <span class="n">epoch_version</span><span class="p">,</span>
     <span class="n">greet</span><span class="p">,</span>
     <span class="n">is_devrelease</span><span class="p">,</span>
+    <span class="n">is_final_release</span><span class="p">,</span>
     <span class="n">is_postrelease</span><span class="p">,</span>
     <span class="n">is_prerelease</span><span class="p">,</span>
     <span class="n">latest_version</span><span class="p">,</span>
@@ -873,6 +896,16 @@ post-release are not.</p>
 <div class="highlight"><pre><span></span><code><span class="o">&gt;&gt;&gt;</span> <span class="n">is_prerelease</span><span class="p">(</span><span class="s2">"2.0.0rc1"</span><span class="p">)</span>
 <span class="kc">True</span>
 <span class="o">&gt;&gt;&gt;</span> <span class="n">is_prerelease</span><span class="p">(</span><span class="s2">"1.0.post1"</span><span class="p">)</span>
+<span class="kc">False</span>
+</code></pre></div>
+<p>Raises <code>packaging.version.InvalidVersion</code> when the string is not a PEP 440
+version.</p>
+<h2 id="is_final_releaseversion"><code>is_final_release(version)</code><a class="headerlink" href="#is_final_releaseversion" title="Permanent link">&para;</a></h2>
+<p>Returns whether a PEP 440 version string is a final release: neither a
+pre-release, a development release nor a post-release.</p>
+<div class="highlight"><pre><span></span><code><span class="o">&gt;&gt;&gt;</span> <span class="n">is_final_release</span><span class="p">(</span><span class="s2">"2.0.0"</span><span class="p">)</span>
+<span class="kc">True</span>
+<span class="o">&gt;&gt;&gt;</span> <span class="n">is_final_release</span><span class="p">(</span><span class="s2">"1.0.post1"</span><span class="p">)</span>
 <span class="kc">False</span>
 </code></pre></div>
 <p>Raises <code>packaging.version.InvalidVersion</code> when the string is not a PEP 440
