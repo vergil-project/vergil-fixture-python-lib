@@ -11,7 +11,7 @@ A fixture run takes the repo through Vergil's full cycle: a change, its PR
 and CI, the merge, a release, and a check of the result. On the way it
 exercises:
 
-- the Python `vrg-validate` gate: ruff, mypy, ty, pytest at 100% branch
+- the Python `vrg-validate` gate: ruff, ty, pytest at 100% branch
   coverage, pip-audit and the license check;
 - CI on every Python version in the version window, as a library gets;
 - the dependency updater, Dependabot alerts and the vulnerability audit,
